@@ -1,19 +1,18 @@
 <img src="213989637.jpeg" align="left" width="400" height="400" style="margin-right: 10px;border-radius:50%; margin-bottom: 2000px;"/>
 
 ## What I'm Doing ✏️
-Right now I am working on a small to-Python compiler!
+Right now I am working on my studies.
 
 ## Projects 📑
 Right now I'm working on:
-- Making my interpreter (**Rhuse**)
 - School
-- Writing my book (**Writing an Interpreter**)
+- Reading Crafting Interpreters
 
 ## Goals ⚽
-- Learning Python
+- Mastering Python
 - Making my own programming language
 - Learning Assembly
-- Learning C
+- Mastering C/C++
 - Making my own CPU
 - Making my own game engine
 
@@ -39,21 +38,13 @@ Right now I'm working on:
 
 ## Languages 🖥
 - Python
-- C
-- JavaScript
+- C++
 
-## Repositories 🖥
-- I have 40 repos, with around a dozen of them being private.
----
 ## Highlighted Repo ⭐
 - Rhuse, my personal compiler/interpreter. It was a huge learning project.
 ## My GitHub Stats 💻
 <p align="center">
-  <img src="https://github-readme-stats-seven-black-76.vercel.app/api?username=dercode-solutions-2025&show_icons=true"/>
-  <img src="https://github-readme-stats-seven-black-76.vercel.app/api/top-langs/?username=dercode-solutions-2025"/>
-</p> 
-
-## Some Of My Projects 📔
-
-- [The Opal Compiler](https://dercode-solutions-2025.github.io/opal-lang)
+  <img src="https://github-readme-stats-seven-black-76.vercel.app/api?username=adam-dev12&show_icons=true"/>
+  <img src="https://github-readme-stats-seven-black-76.vercel.app/api/top-langs/?username=adam-dev12/>
+</p>
 ## Goodbye, and have a good day! 👋
